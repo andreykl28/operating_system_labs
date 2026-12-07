@@ -1,0 +1,10 @@
+threads=4
+experiments=100000
+seed=42
+wins1=48858
+wins2=48621
+draws=2521
+p1=0.488580000
+p2=0.486210000
+p_draw=0.025210000
+seconds=0.010535717

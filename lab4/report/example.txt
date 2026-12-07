@@ -1,0 +1,12 @@
+$ printf 'odd.txt\neven.txt\nHello World\nFoo Bar\nAbcdef\nTest\n' | ./parent
+Parent PID: 1183581
+Enter filename for child1: Enter filename for child2: Child 1 PID: 1183582 (parent 1183581)
+Child 2 PID: 1183583 (parent 1183581)
+Enter lines (Ctrl+D to finish):
+Parent: done
+$ cat odd.txt
+dlroW olleH
+fedcbA
+$ cat even.txt
+raB ooF
+tseT
