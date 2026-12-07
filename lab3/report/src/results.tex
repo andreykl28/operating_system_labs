@@ -54,8 +54,3 @@ $N$ & $R$ & $p$ & $T_p$, с & $S_p$ & $E_p$ \\
 
 \section{Выводы}
 В процессе выполнения лабораторной работы я разобрался, как разделить одну задачу между несколькими потоками и собрать их результаты. На примере игры в кости увидел, что каждый поток может выполнять свою часть экспериментов независимо от остальных. По измерениям понял, что увеличение числа потоков не даёт такого же увеличения скорости: на небольших задачах заметную часть времени занимает само создание потоков.
-\section{Источники}
-\begin{enumerate}[noitemsep]
-\item Linux man-pages: \href{https://man7.org/linux/man-pages/man3/pthread_create.3.html}{pthread\_create(3)}, \href{https://man7.org/linux/man-pages/man3/pthread_join.3.html}{pthread\_join(3)}.
-\item Sebastiano Vigna. SplitMix64, public domain: \href{https://prng.di.unimi.it/splitmix.c}{Исходная реализация SplitMix64}.
-\end{enumerate}

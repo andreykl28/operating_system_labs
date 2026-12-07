@@ -1,3 +1,4 @@
+% Course format adapted from https://github.com/iktovr/PGP-POD-report-template.
 \usepackage[utf8]{inputenc}
 \usepackage[T2B]{fontenc}
 \usepackage[english,russian]{babel}
@@ -15,7 +16,7 @@
   footskip=0mm,
 }
 
-\usepackage{nopageno}
+\pagestyle{empty}
 
 \usepackage{tempora}
 \renewcommand{\ttdefault}{cmtt}
@@ -31,14 +32,12 @@
 
 \usepackage{amsmath}
 \usepackage{amssymb}
-\usepackage{hyperref}
 \usepackage{longtable}
 \usepackage[table]{xcolor}
 \usepackage{array}
-\usepackage{color}
-\usepackage{xcolor}
 
 \usepackage{hyperref}
+\hypersetup{hidelinks,hypertexnames=false}
 
 \newcommand{\MYhref}[3][blue]{\href{#2}{\color{#1}{#3}}}%
 
