@@ -24,3 +24,11 @@ fork+create_process/
 # Root report template
 /report/
 /report.zip
+
+/docs/
+/ docs/
+/lab3/dice
+/lab3/report/*.aux
+/lab3/report/*.log
+/lab3/report/*.out
+__pycache__/
