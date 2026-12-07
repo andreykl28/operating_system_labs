@@ -1,0 +1,5 @@
+473988 bind(..., AF_UNIX "/tmp/os-labs-678.4d4ZfT/0", ...) = 0
+473990 connect(..., AF_UNIX "/tmp/os-labs-678.4d4ZfT/1", ...) = 0
+473990 sendto(..., "...abracadabraabra", ...) = 81
+473993 recvfrom(..., "...abracadabraabra", ...) = 81
+473988 wait4(-1, NULL, WNOHANG, NULL) = 473995

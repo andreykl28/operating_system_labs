@@ -1,0 +1,107 @@
+> create 10 -1
+Ok: 473991
+> create 11 10
+Ok: 473995
+> create 12 11
+Ok: 473999
+> create 13 10
+Ok: 474003
+> create 14 13
+Ok: 474008
+> create 10
+Error: Already exists
+> create 90 91
+Error: Parent not found
+> ping 91
+Error: Not found
+> remove 91
+Error: Not found
+> exec 91
+> Hello
+> H
+Error:91: Not found
+> exec 10
+> hello world
+> hello
+Error:10: Invalid search input
+> exec 12
+> abracadabra
+> abra
+Ok:12: 0;7
+> exec 12
+> aaaa
+> aa
+Ok:12: 0;1;2
+> exec 12
+> A1a1
+> 11
+Ok:12: -1
+> exec 12
+> ab
+> abc
+Ok:12: -1
+$ kill -STOP 473995
+> exec 12
+> abracadabra
+> abra
+> exec 14
+> abab
+> ab
+Ok:14: 0;2
+> ping 10
+Ok: 1
+$ kill -CONT 473995
+Ok:12: 0;7
+$ kill -STOP 473995
+> ping 12
+Ok: 0
+$ kill -CONT 473995
+> ping 12
+Ok: 1
+> remove 13
+Ok
+> ping 13
+Error: Not found
+> ping 14
+Ok: 1
+$ kill -9 473995
+> ping 11
+Ok: 0
+> ping 12
+Ok: 0
+> create 91 12
+Error: Parent is unavailable
+> remove 11
+Error: Node is unavailable
+> exec 12
+> abc
+> a
+Error:12: Node is unavailable
+> ping 10
+Ok: 1
+> ping 14
+Ok: 1
+> exec 14
+> ababa
+> ba
+Ok:14: 1;3
+> create 15 10
+Ok: 474094
+> ping 15
+Ok: 1
+> Ctrl+D
+
+Process and thread IDs (--verbose)
+controller pid=473988 tid=473988
+node=10 pid=473991 io_tid=473991
+node=10 pid=473991 search_tid=473994
+node=11 pid=473995 io_tid=473995
+node=11 pid=473995 search_tid=473998
+node=12 pid=473999 io_tid=473999
+node=12 pid=473999 search_tid=474002
+node=13 pid=474003 io_tid=474003
+node=13 pid=474003 search_tid=474006
+node=14 pid=474008 io_tid=474008
+node=14 pid=474008 search_tid=474021
+node=15 pid=474094 io_tid=474094
+node=15 pid=474094 search_tid=474098
