@@ -15,6 +15,7 @@ typedef struct {
     Result result;
 } Task;
 
+
 static uint64_t next_random(uint64_t *state)
 {
     uint64_t z = (*state += UINT64_C(0x9e3779b97f4a7c15));
@@ -23,7 +24,7 @@ static uint64_t next_random(uint64_t *state)
     return z ^ (z >> 31);
 }
 
-static uint64_t roll_die(uint64_t *state)
+static uint64_t dice_value(uint64_t *state)
 {
     uint64_t x;
     do {
@@ -52,10 +53,10 @@ static void *run_task(void *argument)
         uint64_t a = c->score1;
         uint64_t b = c->score2;
         for (uint64_t j = 0; j < c->rounds; ++j) {
-            a += roll_die(&state);
-            a += roll_die(&state);
-            b += roll_die(&state);
-            b += roll_die(&state);
+            a += dice_value(&state);
+            a += dice_value(&state);
+            b += dice_value(&state);
+            b += dice_value(&state);
         }
         if (a > b) ++local.wins1;
         else if (a < b) ++local.wins2;

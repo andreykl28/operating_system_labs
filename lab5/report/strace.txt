@@ -1,0 +1,83 @@
+execve("build/program2", ["build/program2"], 0x7ffd9b071cc8 /* 103 vars */) = 0
+brk(NULL)                               = 0x5a5ffed40000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7d5784709000
+readlinkat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/proc/self/exe", "/home/andrey/MAI/OS_labs/lab5/build/program2", 4096) = 44
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/glibc-hwcaps/x86-64-v4/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/glibc-hwcaps/x86-64-v4/", 0x7ffdca02ccc0, 0) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/glibc-hwcaps/x86-64-v3/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/glibc-hwcaps/x86-64-v3/", 0x7ffdca02ccc0, 0) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/glibc-hwcaps/x86-64-v2/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/glibc-hwcaps/x86-64-v2/", 0x7ffdca02ccc0, 0) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=77080, ...}) = 0
+mmap(NULL, 77080, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7d57846f6000
+close(3</etc/ld.so.cache>)              = 0
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+read(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0@\0\0\0\0\0\0\0\20n \0\0\0\0\0\0\0\0\0@\08\0\16\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0"..., 832) = 832
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\220s\2\0\0\0\0\0\220s\2\0\0\0\0\0"..., 784, 64) = 784
+fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2129424, ...}) = 0
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\220s\2\0\0\0\0\0\220s\2\0\0\0\0\0"..., 784, 64) = 784
+mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0) = 0x7d5784400000
+mmap(0x7d5784428000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000) = 0x7d5784428000
+mmap(0x7d57845b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1b1000) = 0x7d57845b1000
+mmap(0x7d5784600000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1ff000) = 0x7d5784600000
+mmap(0x7d5784606000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7d5784606000
+close(3</usr/lib/x86_64-linux-gnu/libc.so.6>) = 0
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7d57846f3000
+arch_prctl(ARCH_SET_FS, 0x7d57846f3740) = 0
+set_tid_address(0x7d57846f3a10)         = 405153
+set_robust_list(0x7d57846f3a20, 24)     = 0
+rseq(0x7d57846f4060, 0x20, 0, 0x53053053) = 0
+mprotect(0x7d5784600000, 16384, PROT_READ) = 0
+mprotect(0x5a5ffc00d000, 4096, PROT_READ) = 0
+mprotect(0x7d5784749000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x7d57846f6000, 77080)           = 0
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so", O_RDONLY|O_CLOEXEC) = 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>
+read(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\3305\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\251\2\0\0\0\0\0\0"..., 832) = 832
+getrandom("\xa0\x61\xf8\x75\xd0\xef\x95\x0e", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x5a5ffed40000
+brk(0x5a5ffed61000)                     = 0x5a5ffed61000
+fstat(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, {st_mode=S_IFREG|0775, st_size=15640, ...}) = 0
+mmap(NULL, 16424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0) = 0x7d5784704000
+mmap(0x7d5784705000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0x1000) = 0x7d5784705000
+mmap(0x7d5784706000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0x2000) = 0x7d5784706000
+mmap(0x7d5784707000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0x2000) = 0x7d5784707000
+close(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>) = 0
+mprotect(0x7d5784707000, 4096, PROT_READ) = 0
+write(2<pipe:[2512415]>, "Loaded liblab5_binary.so\n", 25) = 25
+fstat(0<pipe:[2507669]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+read(0<pipe:[2507669]>, "1 10\n0\n1 10\n0\n1 10\n", 4096) = 19
+fstat(1<pipe:[2512414]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+write(1<pipe:[2512414]>, "1010\n", 5)   = 5
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so", O_RDONLY|O_CLOEXEC) = 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>
+read(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\3705\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0Q\3\0\0\0\0\0\0"..., 832) = 832
+fstat(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>, {st_mode=S_IFREG|0775, st_size=15672, ...}) = 0
+mmap(NULL, 16424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>, 0) = 0x7d57846ff000
+mmap(0x7d5784700000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>, 0x1000) = 0x7d5784700000
+mmap(0x7d5784701000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>, 0x2000) = 0x7d5784701000
+mmap(0x7d5784702000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>, 0x2000) = 0x7d5784702000
+close(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so>) = 0
+mprotect(0x7d5784702000, 4096, PROT_READ) = 0
+write(2<pipe:[2512415]>, "Loaded liblab5_ternary.so\n", 26) = 26
+munmap(0x7d5784704000, 16424)           = 0
+write(1<pipe:[2512414]>, "101\n", 4)    = 4
+openat(AT_FDCWD</home/andrey/MAI/OS_labs/lab5>, "/home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so", O_RDONLY|O_CLOEXEC) = 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>
+read(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\3305\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\251\2\0\0\0\0\0\0"..., 832) = 832
+fstat(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, {st_mode=S_IFREG|0775, st_size=15640, ...}) = 0
+mmap(NULL, 16424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0) = 0x7d5784704000
+mmap(0x7d5784705000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0x1000) = 0x7d5784705000
+mmap(0x7d5784706000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0x2000) = 0x7d5784706000
+mmap(0x7d5784707000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>, 0x2000) = 0x7d5784707000
+close(3</home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so>) = 0
+mprotect(0x7d5784707000, 4096, PROT_READ) = 0
+write(2<pipe:[2512415]>, "Loaded liblab5_binary.so\n", 25) = 25
+munmap(0x7d57846ff000, 16424)           = 0
+write(1<pipe:[2512414]>, "1010\n", 5)   = 5
+read(0<pipe:[2507669]>, "", 4096)       = 0
+munmap(0x7d5784704000, 16424)           = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

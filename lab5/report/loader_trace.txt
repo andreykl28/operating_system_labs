@@ -1,0 +1,15 @@
+$ printf '%s\n' '1 10' 0 '1 10' 0 '1 10' | env LD_DEBUG=libs ./build/program2
+Фрагменты журнала загрузчика для библиотек ЛР5 и вывод программы.
+
+         8:	calling init: /home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so
+Loaded liblab5_binary.so
+1010
+         8:	calling init: /home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so
+Loaded liblab5_ternary.so
+         8:	calling fini: /home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so [0]
+101
+         8:	calling init: /home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so
+Loaded liblab5_binary.so
+         8:	calling fini: /home/andrey/MAI/OS_labs/lab5/build/liblab5_ternary.so [0]
+1010
+         8:	calling fini: /home/andrey/MAI/OS_labs/lab5/build/liblab5_binary.so [0]

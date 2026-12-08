@@ -1,0 +1,15 @@
+$ printf '%s\n' out1.txt out2.txt 'Hello World' 'Foo Bar' \
+    Abcdef Test | ./parent
+Parent PID: 19
+Enter filename for child1: Enter filename for child2: Enter lines (Ctrl+D to finish):
+Child PID: 20
+Child PID: 21
+Parent: done
+
+$ cat out1.txt
+dlroW olleH
+fedcbA
+
+$ cat out2.txt
+raB ooF
+tseT

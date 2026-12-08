@@ -28,7 +28,8 @@ fork+create_process/
 /docs/
 / docs/
 /lab3/dice
-/lab3/report/*.aux
-/lab3/report/*.log
-/lab3/report/*.out
+/lab*/report/.report.*/
+/lab*/report/*.aux
+/lab*/report/*.log
+/lab*/report/*.toc
 __pycache__/

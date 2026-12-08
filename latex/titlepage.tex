@@ -1,24 +1,24 @@
 \begin{titlepage}
 \begin{center}
 \large
-МОСКОВСКИЙ АВИАЦИОННЫЙ ИНСТИТУТ\\ (НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ УНИВЕРСИТЕТ)
+МОСКОВСКИЙ АВИАЦИОННЫЙ ИНСТИТУТ\\
+(НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ УНИВЕРСИТЕТ)
 
 \vspace{20pt}
 
 Институт №8 <<Компьютерные науки и прикладная математика>>
 
 Кафедра 806 <<Вычислительная математика и программирование>>
-\end{center}
 
 \vspace{60pt}
 
-\begin{center}
-\bfseries
-\large
-Лабораторная работа \textnumero 3 \\по курсу \enquote{Операционные системы}
+{\bfseries \labtitle\\
+по курсу \enquote{Операционные системы}\par}
 
-\vspace{54pt}
-
+\ifdefined\labvariant
+  \vspace{12pt}
+  Вариант \textnumero\ \labvariant
+\fi
 \end{center}
 
 \vfill
@@ -39,5 +39,3 @@
 Москва, \the\year
 \end{center}
 \end{titlepage}
-
-\pagebreak

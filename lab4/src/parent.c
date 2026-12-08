@@ -71,7 +71,7 @@ static int create_shared_file(void)
         close_checked(fd);
         return -1;
     }
-    /* The mapping descriptor must survive exec and stdout redirection. */
+
     if (fd < STDERR_FILENO + 1) {
         int copy = fcntl(fd, F_DUPFD, STDERR_FILENO + 1);
         if (copy == -1) perror("fcntl F_DUPFD");
@@ -121,7 +121,7 @@ static pid_t start_child(int map_fd, int output, size_t slot)
     _exit(1);
 }
 
-/* 1: reaped successfully, 0: still running, -1: error or unsuccessful exit. */
+
 static int wait_child(pid_t *pid, int options)
 {
     int status;

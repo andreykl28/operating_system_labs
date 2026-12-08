@@ -1,0 +1,32 @@
+473988 01:59:06.768290 execve("/home/andrey/MAI/OS_labs/lab6-8/build/controller", ["/home/andrey/MAI/OS_labs/lab6-8/build/controller", "--verbose"], 0x7ffe2d188698 /* 103 vars */) = 0
+473988 01:59:06.781159 bind(9<UNIX-STREAM:[2857036]>, {sa_family=AF_UNIX, sun_path="/tmp/os-labs-678.4d4ZfT/0"}, 27) = 0
+473991 01:59:06.783378 execve("/home/andrey/MAI/OS_labs/lab6-8/build/worker", ["/home/andrey/MAI/OS_labs/lab6-8/build/worker", "/tmp/os-labs-678.4d4ZfT", "1", "473988", "10", "--verbose"], 0x7ffd3fa81220 /* 103 vars */ <unfinished ...>
+473990 01:59:06.784544 connect(11<UNIX-STREAM:[2857038]>, {sa_family=AF_UNIX, sun_path="/tmp/os-labs-678.4d4ZfT/1"}, 27 <unfinished ...>
+473991 01:59:06.792810 signalfd4(-1, [INT TERM], 8, SFD_CLOEXEC) = 3<signalfd:[INT TERM]>
+473991 01:59:06.796832 bind(10<UNIX-STREAM:[2860073]>, {sa_family=AF_UNIX, sun_path="/tmp/os-labs-678.4d4ZfT/1"}, 27) = 0
+473990 01:59:06.968760 connect(11<UNIX-STREAM:[2857039]>, {sa_family=AF_UNIX, sun_path="/tmp/os-labs-678.4d4ZfT/1"}, 27) = 0
+473993 01:59:06.973660 connect(13<UNIX-STREAM:[2860075]>, {sa_family=AF_UNIX, sun_path="/tmp/os-labs-678.4d4ZfT/0"}, 27) = 0
+473995 01:59:06.981154 execve("/home/andrey/MAI/OS_labs/lab6-8/build/worker", ["/home/andrey/MAI/OS_labs/lab6-8/build/worker", "/tmp/os-labs-678.4d4ZfT", "2", "473988", "11", "--verbose"], 0x7ffd3fa81220 /* 103 vars */ <unfinished ...>
+473995 01:59:06.994279 bind(10<UNIX-STREAM:[2854664]>, {sa_family=AF_UNIX, sun_path="/tmp/os-labs-678.4d4ZfT/2"}, 27) = 0
+473990 01:59:07.724226 sendto(11<UNIX-STREAM:[2857039->2860074]>, "\0O\n\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\4\0\0\0\1\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0abracadabraabra", 81, 0, NULL, 0) = 81
+473993 01:59:07.724312 recvfrom(11<UNIX-STREAM:[2860074->2857039,"/tmp/os-labs-678.4d4ZfT/1"]>, "\0O\n\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\4\0\0\0\1\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0abracadabraabra", 8192, 0, NULL, NULL) = 81
+473993 01:59:07.725133 sendto(15<UNIX-STREAM:[2854665->2860077]>, "\0O\n\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\4\0\0\0\2\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0abracadabraabra", 81, 0, NULL, 0) = 81
+473997 01:59:07.725211 recvfrom(11<UNIX-STREAM:[2860077->2854665,"/tmp/os-labs-678.4d4ZfT/2"]>, "\0O\n\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\4\0\0\0\2\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0abracadabraabra", 8192, 0, NULL, NULL) = 81
+473997 01:59:07.726040 sendto(15<UNIX-STREAM:[2860079->2855681]>, "\0O\n\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\4\0\0\0\3\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0abracadabraabra", 81, 0, NULL, 0) = 81
+474001 01:59:07.726115 recvfrom(11<UNIX-STREAM:[2855681->2860079,"/tmp/os-labs-678.4d4ZfT/3"]>, "\0O\n\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\4\0\0\0\3\0\0\0\1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0abracadabraabra", 8192, 0, NULL, NULL) = 81
+474001 01:59:07.776680 sendto(13<UNIX-STREAM:[2860080->2850674]>, "\0E\v\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\2\0\0\0\3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0000;1;2", 71, 0, NULL, 0 <unfinished ...>
+473997 01:59:07.778293 sendto(13<UNIX-STREAM:[2853789->2856674]>, "\0E\v\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\1\0\0\0\3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0000;1;2", 71, 0, NULL, 0) = 71
+473993 01:59:07.779253 sendto(13<UNIX-STREAM:[2860075->2857040]>, "\0E\v\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0000;1;2", 71, 0, NULL, 0) = 71
+473988 01:59:09.916529 kill(474003, SIGTERM) = 0
+473988 01:59:09.937179 wait4(-1, NULL, WNOHANG, NULL) = 474003
+473998 01:59:09.947980 +++ killed by SIGKILL +++
+473997 01:59:09.947987 +++ killed by SIGKILL +++
+473996 01:59:09.947996 +++ killed by SIGKILL +++
+473995 01:59:09.948633 +++ killed by SIGKILL +++
+473988 01:59:09.948665 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=473995, si_uid=1000, si_status=SIGKILL, si_utime=0, si_stime=1 /* 0.01 s */} ---
+473988 01:59:09.974482 wait4(-1, NULL, WNOHANG, NULL) = 473995
+473988 01:59:10.249519 wait4(-1, NULL, WNOHANG, NULL) = 473991
+473988 01:59:10.249613 wait4(-1, NULL, WNOHANG, NULL) = 473999
+473988 01:59:10.253099 unlinkat(3</tmp/os-labs-678.4d4ZfT>, "6", 0) = 0
+473988 01:59:10.253210 unlinkat(3</tmp/os-labs-678.4d4ZfT>, "0", 0) = 0
+473988 01:59:10.253280 unlinkat(3</tmp/os-labs-678.4d4ZfT>, "3", 0) = 0
