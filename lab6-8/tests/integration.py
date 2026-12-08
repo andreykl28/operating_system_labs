@@ -77,7 +77,6 @@ class Session:
         deadline = monotonic() + 2
         while monotonic() < deadline:
             if self.trace:
-                # ptrace can report individual syscall stops before the group stop.
                 stopped = len(marker.findall(self.trace.read_text())) > prior_stops
             else:
                 state = Path(f"/proc/{pid}/status").read_text()

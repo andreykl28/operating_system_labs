@@ -15,7 +15,7 @@ typedef struct {
     Result result;
 } Task;
 
-/* SplitMix64 by Sebastiano Vigna (public domain). */
+
 static uint64_t next_random(uint64_t *state)
 {
     uint64_t z = (*state += UINT64_C(0x9e3779b97f4a7c15));

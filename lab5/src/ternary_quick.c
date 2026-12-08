@@ -29,7 +29,7 @@ static void quicksort(int *values, int left, int right)
 {
     while (left < right) {
         int boundary = partition(values, left, right);
-        /* Recurse into the smaller half to bound stack depth. */
+
         if (boundary - left + 1 < right - boundary) {
             quicksort(values, left, boundary);
             left = boundary + 1;

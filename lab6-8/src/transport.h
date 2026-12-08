@@ -25,7 +25,7 @@ inline constexpr std::size_t max_text_size = 100'000'000;
 
 enum class Operation : std::uint32_t { ping, search, pong, result, failed };
 
-// Every peer runs the same native binary protocol on this Linux host.
+
 struct Header {
     Request request;
     std::uint64_t text_size;
@@ -68,7 +68,7 @@ public:
     static constexpr int input_closed = ZMQ_POLLERR;
 
     Mailbox(std::string directory, Endpoint self);
-    // Both the mailbox and an optional native file descriptor can wake the event loop.
+
     int wait(long milliseconds, int fd = -1);
     std::optional<Message> receive();
     bool forward(Message message);
@@ -99,6 +99,6 @@ private:
 
 bool alphanumeric(std::string_view text);
 
-} // namespace lab
+}
 
 #endif

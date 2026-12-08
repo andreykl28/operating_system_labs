@@ -9,7 +9,7 @@ static inline char *format_number(long number, unsigned int base)
     char reversed[sizeof(unsigned long) * CHAR_BIT + 1];
     unsigned long magnitude = (unsigned long)number;
     if (number < 0) {
-        /* Unsigned subtraction also represents the magnitude of LONG_MIN. */
+
         magnitude = 0UL - magnitude;
     }
 

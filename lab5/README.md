@@ -56,4 +56,4 @@ make trace
 
 Команда `make trace` запускает `program2` под `strace` с двумя переключениями. Выборка показывает открытие и отображение обеих библиотек, `munmap` и вывод программы. [Полная трасса](report/strace.txt), [выборка](report/strace_short.txt).
 
-Отчёт собирается командой `make report` через `pdflatex`. [Отчёт](report/report.pdf), [сборка шаблона](../README.md#пересборка-отчётов).
+Отчёт собирается командой `make report` через `pdflatex`. [Отчёт](report/report.pdf), [сборка шаблона](../latex/README.md).

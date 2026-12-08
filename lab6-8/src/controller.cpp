@@ -280,7 +280,7 @@ public:
             return;
         }
         const auto endpoint = it->second.endpoint;
-        // Let searches with the old route return before changing the topology.
+
         while (!interrupted && it->second.pid > 0 && has_search_through(endpoint)) {
             service(50);
         }
@@ -301,7 +301,7 @@ public:
     int service(long milliseconds, int fd = -1)
     {
         const int events = mailbox_.wait(milliseconds, fd);
-        // Limit each pass so incoming replies cannot starve the input or timeouts.
+
         for (int count = 0; count < 32; ++count) {
             auto message = mailbox_.receive();
             if (!message) {
@@ -427,7 +427,7 @@ private:
                 continue;
             }
             if (expired) {
-                // A long search may continue as long as its route still answers small probes.
+
                 if (!mailbox_.forward(Message::request(request, Operation::ping, search.route))) {
                     exec_error(search.id, "Invalid route");
                     it = searches_.erase(it);
@@ -581,7 +581,7 @@ void run(Controller &controller)
             controller.remove(id);
         } else {
             auto text = next_line(controller, input, max_text_size + 1);
-            // Once the pattern is longer than the text, its remaining bytes cannot affect the result.
+
             auto pattern = next_line(controller, input, text ? text->size() + 2 : 2);
             if (text && pattern) {
                 controller.search(id, *text, *pattern);
@@ -593,7 +593,7 @@ void run(Controller &controller)
     controller.finish();
 }
 
-} // namespace
+}
 
 int main(int argc, char **argv)
 {

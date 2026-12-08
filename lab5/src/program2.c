@@ -30,7 +30,7 @@ static int resolve_function(void *handle, const char *name, void *function_point
         return -1;
     }
 
-    /* Copy the POSIX symbol address into the function pointer on Linux. */
+
     _Static_assert(sizeof(Translation) == sizeof(void *), "incompatible function pointer size");
     _Static_assert(sizeof(SortArray) == sizeof(void *), "incompatible function pointer size");
     memcpy(function_pointer, &symbol, sizeof(symbol));

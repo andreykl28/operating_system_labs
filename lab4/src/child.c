@@ -139,7 +139,7 @@ int main(int argc, char **argv)
     int result = close_checked(fd);
     if (shared == NULL) return EXIT_FAILURE;
 
-    /* Check the parent again after registering the signal to cover the race. */
+
     if (prctl(PR_SET_PDEATHSIG, (unsigned long)SIGKILL, 0UL, 0UL, 0UL) == -1) {
         perror("prctl PR_SET_PDEATHSIG");
         result = -1;

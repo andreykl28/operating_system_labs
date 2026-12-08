@@ -252,7 +252,7 @@ void run_worker(const char *directory, Endpoint self, const char *id, bool verbo
     }
 }
 
-} // namespace
+}
 
 int main(int argc, char **argv)
 {

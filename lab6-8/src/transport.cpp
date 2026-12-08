@@ -24,7 +24,7 @@ void set_header(std::string &bytes, const Header &header)
     std::memcpy(bytes.data(), &header, sizeof(header));
 }
 
-} // namespace
+}
 
 Message::Message()
 {
@@ -45,7 +45,7 @@ Message::Message(std::string bytes)
 
 Message::Message(Message &&other) noexcept
 {
-    // Both operations are infallible for valid zmq_msg_t objects.
+
     zmq_msg_init(&frame_);
     zmq_msg_move(&frame_, &other.frame_);
 }
@@ -279,4 +279,4 @@ bool alphanumeric(std::string_view text)
     });
 }
 
-} // namespace lab
+}
